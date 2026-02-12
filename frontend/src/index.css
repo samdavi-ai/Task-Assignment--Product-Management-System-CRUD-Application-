@@ -1,0 +1,59 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+/* Custom Glassmorphism & Neon Theme */
+:root {
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-surface: rgba(255, 255, 255, 0.05);
+  --neon-primary: #8b5cf6;
+  --neon-secondary: #06b6d4;
+}
+
+body {
+  @apply bg-slate-950 text-gray-100 antialiased selection:bg-violet-500/30 selection:text-violet-200;
+  font-family: 'Rajdhani', sans-serif;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 20%),
+    radial-gradient(circle at 90% 80%, rgba(6, 182, 212, 0.15) 0%, transparent 20%);
+  background-attachment: fixed;
+}
+
+/* Glass Utility Classes */
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-xl;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-lg rounded-xl transition-all duration-300 hover:bg-white/10 hover:border-white/20 hover:shadow-violet-500/10;
+}
+
+.glass-input {
+  @apply bg-black/20 border border-white/10 text-white placeholder-gray-500 focus:border-violet-500/50 focus:ring-2 focus:ring-violet-500/20 focus:bg-black/40 transition-all duration-200 font-sans;
+}
+
+.neon-text {
+  font-family: 'Orbitron', sans-serif;
+  text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.5);
+}

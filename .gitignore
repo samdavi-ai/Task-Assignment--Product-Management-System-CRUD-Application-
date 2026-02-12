@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+target/
+.mvn/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+*.class
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Uploads (user-generated content)
+backend/uploads/
+
+# Database
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
+*.temp
+errors.txt
+backend_*.log
